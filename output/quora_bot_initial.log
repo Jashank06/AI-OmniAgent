@@ -1,0 +1,38 @@
+HuggingFace API failed (404). Falling back to local Ollama.
+HuggingFace API failed (404). Falling back to local Ollama.
+HuggingFace API failed (404). Falling back to local Ollama.
+============================================================
+  OmniAgent — Quora Auto-Answer Bot
+============================================================
+🔐 Logging into Quora...
+   ✅ Login successful!
+
+🔍 Searching Quora for: 'how to send bulk emails'
+   ⚠️ No questions found for this keyword.
+
+🔍 Searching Quora for: 'bulk email sender android'
+   ⚠️ No questions found for this keyword.
+
+🔍 Searching Quora for: 'mass email android app'
+
+📋 Answering: How do I develop an Android app for sending mass email from ...
+   🔗 https://www.quora.com/How-do-I-develop-an-Android-app-for-sending-mass-email-from-a-spreadsheet
+   ✅ Answer posted successfully!
+
+🔍 Searching Quora for: 'bulk email without getting blocked'
+
+📋 Answering: What are some effective methods for sending bulk emails with...
+   🔗 https://www.quora.com/unanswered/What-are-some-effective-methods-for-sending-bulk-emails-without-getting-blocked
+   ✅ Answer posted successfully!
+
+🔍 Searching Quora for: 'send emails to list android'
+   ⚠️ No questions found for this keyword.
+
+🔍 Searching Quora for: 'email marketing for small business'
+
+📋 Answering: Is email marketing good for small businesses?...
+   🔗 https://www.quora.com/Is-email-marketing-good-for-small-businesses
+   ✅ Answer posted successfully!
+
+🎉 Done! Total answers posted: 3
+============================================================

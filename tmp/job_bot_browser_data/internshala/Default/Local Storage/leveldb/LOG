@@ -1,0 +1,6 @@
+2026/03/10-02:16:10.868 183ae7 Reusing MANIFEST /Users/Jay/Projects/Personal LLM/OmniAgent/tmp/job_bot_browser_data/internshala/Default/Local Storage/leveldb/MANIFEST-000001
+2026/03/10-02:16:10.871 183ae7 Recovering log #3
+2026/03/10-02:16:10.871 183ae7 Reusing old log /Users/Jay/Projects/Personal LLM/OmniAgent/tmp/job_bot_browser_data/internshala/Default/Local Storage/leveldb/000003.log 
+2026/03/10-02:24:30.434 183aea Level-0 table #5: started
+2026/03/10-02:24:30.440 183aea Level-0 table #5: 37205 bytes OK
+2026/03/10-02:24:30.444 183aea Delete type=0 #3

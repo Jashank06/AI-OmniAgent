@@ -1,0 +1,164 @@
+2026-03-05 10:05:01,349 [INFO] ============================================================
+2026-03-05 10:05:01,349 [INFO] ============================================================
+2026-03-05 10:05:01,349 [INFO]   OmniAgent — HN/IH Poster Daily Scheduler
+2026-03-05 10:05:01,349 [INFO]   OmniAgent — HN/IH Poster Daily Scheduler
+2026-03-05 10:05:01,350 [INFO] ============================================================
+2026-03-05 10:05:01,350 [INFO] ============================================================
+2026-03-05 10:05:01,350 [INFO] ⏰ Next HN/IH run at 10:00 AM — waiting 1435.0 minutes...
+2026-03-05 10:05:01,350 [INFO] ⏰ Next HN/IH run at 10:00 AM — waiting 1435.0 minutes...
+2026-03-05 12:05:01,318 [INFO] ============================================================
+2026-03-05 12:05:01,318 [INFO] ============================================================
+2026-03-05 12:05:01,319 [INFO]   OmniAgent — HN/IH Poster Daily Scheduler
+2026-03-05 12:05:01,319 [INFO]   OmniAgent — HN/IH Poster Daily Scheduler
+2026-03-05 12:05:01,319 [INFO] ============================================================
+2026-03-05 12:05:01,319 [INFO] ============================================================
+2026-03-05 12:05:01,319 [INFO] ⏰ Next HN/IH run at 10:00 AM — waiting 1315.0 minutes...
+2026-03-05 12:05:01,319 [INFO] ⏰ Next HN/IH run at 10:00 AM — waiting 1315.0 minutes...
+2026-03-05 14:05:01,779 [INFO] ============================================================
+2026-03-05 14:05:01,779 [INFO] ============================================================
+2026-03-05 14:05:01,780 [INFO]   OmniAgent — HN/IH Poster Daily Scheduler
+2026-03-05 14:05:01,780 [INFO]   OmniAgent — HN/IH Poster Daily Scheduler
+2026-03-05 14:05:01,780 [INFO] ============================================================
+2026-03-05 14:05:01,780 [INFO] ============================================================
+2026-03-05 14:05:01,780 [INFO] ⏰ Next HN/IH run at 10:00 AM — waiting 1195.0 minutes...
+2026-03-05 14:05:01,780 [INFO] ⏰ Next HN/IH run at 10:00 AM — waiting 1195.0 minutes...
+2026-03-05 17:05:01,726 [INFO] ============================================================
+2026-03-05 17:05:01,726 [INFO] ============================================================
+2026-03-05 17:05:01,727 [INFO]   OmniAgent — HN/IH Poster Daily Scheduler
+2026-03-05 17:05:01,727 [INFO]   OmniAgent — HN/IH Poster Daily Scheduler
+2026-03-05 17:05:01,727 [INFO] ============================================================
+2026-03-05 17:05:01,727 [INFO] ============================================================
+2026-03-05 17:05:01,728 [INFO] ⏰ Next HN/IH run at 10:00 AM — waiting 1015.0 minutes...
+2026-03-05 17:05:01,728 [INFO] ⏰ Next HN/IH run at 10:00 AM — waiting 1015.0 minutes...
+2026-03-05 20:05:02,019 [INFO] ============================================================
+2026-03-05 20:05:02,019 [INFO] ============================================================
+2026-03-05 20:05:02,019 [INFO]   OmniAgent — HN/IH Poster Daily Scheduler
+2026-03-05 20:05:02,019 [INFO]   OmniAgent — HN/IH Poster Daily Scheduler
+2026-03-05 20:05:02,019 [INFO] ============================================================
+2026-03-05 20:05:02,019 [INFO] ============================================================
+2026-03-05 20:05:02,020 [INFO] ⏰ Next HN/IH run at 10:00 AM — waiting 835.0 minutes...
+2026-03-05 20:05:02,020 [INFO] ⏰ Next HN/IH run at 10:00 AM — waiting 835.0 minutes...
+2026-03-06 00:00:29,567 [INFO] ============================================================
+2026-03-06 00:00:29,567 [INFO] ============================================================
+2026-03-06 00:00:29,567 [INFO]   OmniAgent — HN/IH Poster Daily Scheduler (Smart Mode)
+2026-03-06 00:00:29,567 [INFO]   OmniAgent — HN/IH Poster Daily Scheduler (Smart Mode)
+2026-03-06 00:00:29,567 [INFO] ============================================================
+2026-03-06 00:00:29,567 [INFO] ============================================================
+2026-03-06 00:00:29,567 [INFO] ⏰ Next run at 10:00 AM — waiting 599.5 minutes...
+2026-03-06 00:00:29,567 [INFO] ⏰ Next run at 10:00 AM — waiting 599.5 minutes...
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+2026-03-06 15:49:37,600 [INFO] 🚀 Run #1 — Posting to HN & Indie Hackers
+2026-03-06 15:49:37,600 [INFO] 🚀 Run #1 — Posting to HN & Indie Hackers
+2026-03-06 15:49:38,398 [INFO] HTTP Request: POST https://router.huggingface.co/hf-inference/models/Jashank06/omniagent-llama3-marketing-v2 "HTTP/1.1 404 Not Found"
+============================================================
+  OmniAgent — HN & IH Poster (HEADLESS MODE)
+============================================================
+🧠 Generating AI story for Hacker News...
+2026-03-06 15:49:38,398 [INFO] HTTP Request: POST https://router.huggingface.co/hf-inference/models/Jashank06/omniagent-llama3-marketing-v2 "HTTP/1.1 404 Not Found"
+2026-03-06 15:49:38,401 [WARNING] HuggingFace API failed (404). Falling back to local Ollama.
+2026-03-06 15:49:38,401 [WARNING] HuggingFace API failed (404). Falling back to local Ollama.
+2026-03-06 15:50:00,916 [INFO] HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-03-06 15:50:00,916 [INFO] HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-03-06 15:50:00,931 [INFO] ✅ Run #1 completed!
+⏩ Skipping: Title 'Show HN: An Android app that lets small businesses run email campaigns for free' was already posted.
+2026-03-06 15:50:00,931 [INFO] ✅ Run #1 completed!
+2026-03-06 15:50:00,932 [INFO] ⏰ Next run at 05:00 PM — waiting 70.0 minutes...
+2026-03-06 15:50:00,932 [INFO] ⏰ Next run at 05:00 PM — waiting 70.0 minutes...
+2026-03-06 16:59:59,866 [INFO] 🚀 Run #2 — Posting to HN & Indie Hackers
+2026-03-06 16:59:59,866 [INFO] 🚀 Run #2 — Posting to HN & Indie Hackers
+2026-03-06 17:00:00,703 [INFO] HTTP Request: POST https://router.huggingface.co/hf-inference/models/Jashank06/omniagent-llama3-marketing-v2 "HTTP/1.1 404 Not Found"
+============================================================
+  OmniAgent — HN & IH Poster (HEADLESS MODE)
+============================================================
+🧠 Generating AI story for Hacker News...
+2026-03-06 17:00:00,703 [INFO] HTTP Request: POST https://router.huggingface.co/hf-inference/models/Jashank06/omniagent-llama3-marketing-v2 "HTTP/1.1 404 Not Found"
+2026-03-06 17:00:00,707 [WARNING] HuggingFace API failed (404). Falling back to local Ollama.
+2026-03-06 17:00:00,707 [WARNING] HuggingFace API failed (404). Falling back to local Ollama.
+2026-03-06 17:00:20,140 [INFO] HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-03-06 17:00:20,140 [INFO] HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-03-06 17:01:13,272 [INFO] ✅ Run #2 completed!
+
+📝 Generated Post Title: Show HN: Email Sender Pro – bypass SMTP limits with a smart Android app
+
+💾 Post saved locally: output/hn_post_both_20260306_170020.md
+🔐 Logging into Hacker News...
+   ✅ Logged into Hacker News!
+✍️ Submitting 'Show HN' post...
+   ✅ Post submitted! URL: https://news.ycombinator.com/newest
+🔐 Logging into Indie Hackers...
+❌ Indie Hackers posting error: Page.wait_for_selector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator("input[name='email']") to be visible
+
+
+🎉 Post published successfully!
+============================================================
+2026-03-06 17:01:13,272 [INFO] ✅ Run #2 completed!
+2026-03-06 17:01:13,272 [INFO] ⏰ Next run at 08:00 PM — waiting 178.8 minutes...
+2026-03-06 17:01:13,272 [INFO] ⏰ Next run at 08:00 PM — waiting 178.8 minutes...
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+2026-03-06 19:59:59,685 [INFO] 🚀 Run #3 — Posting to HN & Indie Hackers
+2026-03-06 19:59:59,685 [INFO] 🚀 Run #3 — Posting to HN & Indie Hackers
+2026-03-06 20:00:00,400 [INFO] HTTP Request: POST https://router.huggingface.co/hf-inference/models/Jashank06/omniagent-llama3-marketing-v2 "HTTP/1.1 404 Not Found"
+============================================================
+  OmniAgent — HN & IH Poster (HEADLESS MODE)
+============================================================
+🧠 Generating AI story for Hacker News...
+2026-03-06 20:00:00,400 [INFO] HTTP Request: POST https://router.huggingface.co/hf-inference/models/Jashank06/omniagent-llama3-marketing-v2 "HTTP/1.1 404 Not Found"
+2026-03-06 20:00:00,405 [WARNING] HuggingFace API failed (404). Falling back to local Ollama.
+2026-03-06 20:00:00,405 [WARNING] HuggingFace API failed (404). Falling back to local Ollama.
+2026-03-06 20:00:22,208 [INFO] HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-03-06 20:00:22,208 [INFO] HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-03-06 20:00:22,231 [INFO] ✅ Run #3 completed!
+⏩ Skipping: Title 'Show HN: I built an AI-powered bulk email app for Android (free, open approach)' was already posted.
+2026-03-06 20:00:22,231 [INFO] ✅ Run #3 completed!
+2026-03-06 20:00:22,232 [INFO] ⏰ Next run at 10:00 AM — waiting 839.6 minutes...
+2026-03-06 20:00:22,232 [INFO] ⏰ Next run at 10:00 AM — waiting 839.6 minutes...
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/bin/python3: can't open file '/Users/Jay/Projects/Personal LLM/OmniAgent/schedule_hn_poster.py': [Errno 2] No such file or directory

@@ -1,0 +1,17 @@
+2026/03/15-16:50:12.509 4de07a Reusing MANIFEST /Users/Jay/Projects/Personal LLM/OmniAgent/tmp/job_bot_browser_data/naukri/Default/Session Storage/MANIFEST-000001
+2026/03/15-16:50:12.510 4de07a Recovering log #22
+2026/03/15-16:50:12.511 4de07a Level-0 table #25: started
+2026/03/15-16:50:12.517 4de07a Level-0 table #25: 28116 bytes OK
+2026/03/15-16:50:12.517 4de07a Recovering log #25
+2026/03/15-16:50:12.518 4de07a Reusing old log /Users/Jay/Projects/Personal LLM/OmniAgent/tmp/job_bot_browser_data/naukri/Default/Session Storage/000025.log 
+2026/03/15-16:50:12.520 4de07a Delete type=2 #26
+2026/03/15-16:50:12.520 4de07a Delete type=0 #22
+2026/03/15-16:50:12.525 4de080 Compacting 4@0 + 1@1 files
+2026/03/15-16:50:12.529 4de080 Generated table #26@0: 11 keys, 15296 bytes
+2026/03/15-16:50:12.530 4de080 Compacted 4@0 + 1@1 files => 15296 bytes
+2026/03/15-16:50:12.531 4de080 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/03/15-16:50:12.531 4de080 Delete type=2 #14
+2026/03/15-16:50:12.531 4de080 Delete type=2 #16
+2026/03/15-16:50:12.531 4de080 Delete type=2 #20
+2026/03/15-16:50:12.531 4de080 Delete type=2 #23
+2026/03/15-16:50:12.531 4de080 Delete type=2 #25

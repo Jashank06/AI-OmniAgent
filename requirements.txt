@@ -1,0 +1,46 @@
+# ── Web Framework ──────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+slowapi==0.1.9
+
+# ── Settings / Env ─────────────────────────────────────────
+pydantic==2.7.1
+pydantic-settings==2.2.1
+python-dotenv==1.0.1
+
+# ── HTTP Client ────────────────────────────────────────────
+httpx==0.27.0
+
+# ── Database (MongoDB async) ───────────────────────────────
+motor==3.4.0
+pymongo==4.7.2
+
+# ── Scheduler ─────────────────────────────────────────────
+apscheduler==3.10.4
+
+# ── Reddit ────────────────────────────────────────────────
+praw==7.7.1
+
+# ── Telegram ─────────────────────────────────────────────
+python-telegram-bot==21.2
+
+# ── Twitter ──────────────────────────────────────────────
+tweepy==4.14.0
+
+# ── YouTube ──────────────────────────────────────────────
+google-api-python-client==2.129.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0
+
+# ── Logging ──────────────────────────────────────────────
+structlog==24.1.0
+
+# ── Utilities ────────────────────────────────────────────
+python-dateutil==2.9.0
+playwright==1.44.0
+python-slugify==8.0.4
+
+# ── Job Bot ─────────────────────────────────────────────
+fake-useragent==1.5.1
+numpy==1.26.4
+aiohttp==3.9.5

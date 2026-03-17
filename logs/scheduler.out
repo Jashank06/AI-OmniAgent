@@ -1,0 +1,176 @@
+2026-03-07 00:55:43,835 [apscheduler.scheduler] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-07 00:55:43,835 [apscheduler.scheduler] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-07 00:55:43,835 [apscheduler.scheduler] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-07 00:55:43,836 [apscheduler.scheduler] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-07 00:55:43,836 [apscheduler.scheduler] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-07 00:55:43,836 [apscheduler.scheduler] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-07 00:55:43,836 [apscheduler.scheduler] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-07 00:55:43,836 [apscheduler.scheduler] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-07 00:55:43,836 [apscheduler.scheduler] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-07 00:55:43,836 [apscheduler.scheduler] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-07 00:55:43,836 [apscheduler.scheduler] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-07 00:55:43,836 [apscheduler.scheduler] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-07 00:55:43,836 [apscheduler.scheduler] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-07 00:55:43,837 [apscheduler.scheduler] INFO: Added job "Facebook AM" to job store "default"
+2026-03-07 00:55:43,837 [apscheduler.scheduler] INFO: Added job "Facebook PM" to job store "default"
+2026-03-07 00:55:43,837 [apscheduler.scheduler] INFO: Added job "Instagram Noon" to job store "default"
+2026-03-07 00:55:43,837 [apscheduler.scheduler] INFO: Added job "Telegram AM" to job store "default"
+2026-03-07 00:55:43,837 [apscheduler.scheduler] INFO: Added job "Telegram PM" to job store "default"
+2026-03-07 00:55:43,837 [apscheduler.scheduler] INFO: Added job "Pinterest AM" to job store "default"
+2026-03-07 00:55:43,837 [apscheduler.scheduler] INFO: Added job "Slack AM" to job store "default"
+2026-03-07 00:55:43,837 [apscheduler.scheduler] INFO: Added job "Dev.to MWF" to job store "default"
+2026-03-07 00:55:43,838 [apscheduler.scheduler] INFO: Added job "Hashnode Tu/Th" to job store "default"
+2026-03-07 00:55:43,838 [apscheduler.scheduler] INFO: Added job "Hacker News Wed" to job store "default"
+2026-03-07 00:55:43,838 [apscheduler.scheduler] INFO: Added job "Quora AM" to job store "default"
+2026-03-07 00:55:43,838 [apscheduler.scheduler] INFO: Added job "Quora PM" to job store "default"
+2026-03-07 00:55:43,838 [apscheduler.scheduler] INFO: Added job "Indie Hackers Fri" to job store "default"
+2026-03-07 00:55:43,838 [apscheduler.scheduler] INFO: Scheduler started
+2026-03-07 14:57:08,063 [apscheduler.executors.default] WARNING: Run time of job "Telegram AM (trigger: cron[hour='9', minute='0'], next run at: 2026-03-08 09:00:00 IST)" was missed by 5:57:08.062587
+2026-03-07 14:57:08,068 [apscheduler.executors.default] WARNING: Run time of job "Facebook AM (trigger: cron[hour='10', minute='0'], next run at: 2026-03-08 10:00:00 IST)" was missed by 4:57:08.068238
+2026-03-07 14:57:08,068 [apscheduler.executors.default] WARNING: Run time of job "Slack AM (trigger: cron[hour='10', minute='30'], next run at: 2026-03-08 10:30:00 IST)" was missed by 4:27:08.068316
+2026-03-07 14:57:08,068 [apscheduler.executors.default] WARNING: Run time of job "Pinterest AM (trigger: cron[hour='11', minute='0'], next run at: 2026-03-08 11:00:00 IST)" was missed by 3:57:08.068376
+2026-03-07 14:57:08,068 [apscheduler.executors.default] WARNING: Run time of job "Quora AM (trigger: cron[hour='11', minute='0'], next run at: 2026-03-08 11:00:00 IST)" was missed by 3:57:08.068432
+2026-03-07 14:57:08,068 [apscheduler.executors.default] WARNING: Run time of job "Instagram Noon (trigger: cron[hour='12', minute='0'], next run at: 2026-03-08 12:00:00 IST)" was missed by 2:57:08.068509
+2026-03-07 16:00:00,001 [apscheduler.executors.default] INFO: Running job "Quora PM (trigger: cron[hour='16', minute='0'], next run at: 2026-03-08 16:00:00 IST)" (scheduled at 2026-03-07 16:00:00+05:30)
+2026-03-07 16:00:00,006 [__main__] INFO: 🕐 Scheduled job firing for: quora
+2026-03-07 16:00:00,023 [tools.image_manager] INFO: Picked image: ChatGPT Image Mar 7, 2026, 12_18_28 AM.png
+2026-03-07 16:00:19,214 [httpx] INFO: HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-03-07 16:03:30,347 [apscheduler.executors.default] INFO: Job "Quora PM (trigger: cron[hour='16', minute='0'], next run at: 2026-03-08 16:00:00 IST)" executed successfully
+2026-03-07 18:00:00,007 [apscheduler.executors.default] INFO: Running job "Telegram PM (trigger: cron[hour='18', minute='0'], next run at: 2026-03-08 18:00:00 IST)" (scheduled at 2026-03-07 18:00:00+05:30)
+2026-03-07 18:00:00,012 [__main__] INFO: 🕐 Scheduled job firing for: telegram
+2026-03-07 18:00:00,020 [tools.image_manager] INFO: Picked image: ChatGPT Image Mar 7, 2026, 12_18_28 AM.png
+2026-03-07 18:00:09,378 [httpx] INFO: HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+/Users/Jay/Projects/Personal LLM/OmniAgent/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+2026-03-07 18:00:09,891 [tools.omni_poster] ERROR: Platform telegram failed: cannot import name 'send_message' from partially initialized module 'tools.telegram_tool' (most likely due to a circular import) (/Users/Jay/Projects/Personal LLM/OmniAgent/tools/telegram_tool.py)
+2026-03-07 18:00:09,891 [apscheduler.executors.default] INFO: Job "Telegram PM (trigger: cron[hour='18', minute='0'], next run at: 2026-03-08 18:00:00 IST)" executed successfully
+2026-03-07 19:00:00,007 [apscheduler.executors.default] INFO: Running job "Facebook PM (trigger: cron[hour='19', minute='0'], next run at: 2026-03-08 19:00:00 IST)" (scheduled at 2026-03-07 19:00:00+05:30)
+2026-03-07 19:00:00,010 [__main__] INFO: 🕐 Scheduled job firing for: facebook
+2026-03-07 19:00:00,016 [tools.image_manager] INFO: Picked image: ChatGPT Image Mar 7, 2026, 12_18_28 AM.png
+2026-03-07 19:00:10,301 [httpx] INFO: HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-03-07 19:00:17,492 [httpx] INFO: HTTP Request: POST https://graph.facebook.com/v19.0/1047811215073134/photos "HTTP/1.1 200 OK"
+2026-03-07 19:00:17,495 [tools.facebook_impl] INFO: Facebook post created: 122103534567283190, post_id: 1047811215073134_122103534591283190
+2026-03-07 19:00:18,172 [httpx] INFO: HTTP Request: GET https://graph.facebook.com/v19.0/122103534567283190?fields=images%2Csource&access_token=EAANClt04AVwBQ1jZB235IKlDAQhtOehNRG9aAJiMBbtaJLsbgkrMCA4wgVSl5SBAvfk4ZAZAwMVsIadMXKG8JHkWaQAayEcRrhms50jxg4xrBbLAqHgyv5DWmihCi5ARGTCZByuUUY2GLvpyMA7DpyujZB1xxtCUXXqNoQTNvHoZAcFD2eHKH0Q3uEPFjfwLHLywwmaHDL "HTTP/1.1 200 OK"
+2026-03-07 19:00:18,178 [tools.omni_poster] INFO: Extracted Facebook photo URL: https://scontent.fdel11-2.fna.fbcdn.net/v/t39.30808-6/649077
+2026-03-07 19:00:18,184 [apscheduler.executors.default] INFO: Job "Facebook PM (trigger: cron[hour='19', minute='0'], next run at: 2026-03-08 19:00:00 IST)" executed successfully
+2026-03-07 19:21:44,322 [apscheduler.scheduler] INFO: Scheduler has been shut down
+
+════════════════════════════════════════════════════════════
+  🤖 OmniAgent Promotion Scheduler
+  📋 Active platforms: facebook, instagram, telegram, pinterest, slack, devto, hashnode, quora, hackernews, indiehackers
+════════════════════════════════════════════════════════════
+
+📅 Setting up schedule for 10 active platforms...
+
+  ✅ Facebook: 10:00 AM, 7:00 PM IST
+  ✅ Instagram: 12:00 PM IST
+  ✅ Telegram: 9:00 AM, 6:00 PM IST
+  ✅ Pinterest: 11:00 AM IST
+  ✅ Slack: 10:30 AM IST
+  ✅ Dev.to: 8:00 AM IST (Mon/Wed/Fri)
+  ✅ Hashnode: 8:00 AM IST (Tue/Thu)
+  ✅ Hacker News: 9:00 PM IST (Wed)
+  ✅ Quora: 11:00 AM, 4:00 PM IST
+  ✅ Indie Hackers: 3:00 PM IST (Fri)
+
+📊 Total scheduled jobs: 13
+
+🟢 Scheduler is RUNNING. Press Ctrl+C to stop.
+
+
+============================================================
+  🚀 OmniAgent Unified Poster — 2026-03-07 16:00:00
+  📋 Active platforms: quora
+  🔴 LIVE MODE
+============================================================
+
+📸 Selected image: ChatGPT Image Mar 7, 2026, 12_18_28 AM.png
+
+────────────────────────────────────────
+📤 [QUORA]
+  ✍️  Generated content (1945 chars)
+============================================================
+  OmniAgent — Quora Bot (HEADLESS MODE)
+============================================================
+🔐 Logging into Quora...
+   ✅ Login successful!
+
+🔍 Searching Quora for: 'how to send bulk emails'
+   ⏩ Skipping 'Ask Question' for 'how to send bulk emails' because no answers were posted.
+
+🔍 Searching Quora for: 'bulk email sender android'
+   ⚠️ No questions found for this keyword.
+   ⏩ Skipping 'Ask Question' for 'bulk email sender android' because no answers were posted.
+
+🔍 Searching Quora for: 'mass email android app'
+   ⏩ Skipping 'Ask Question' for 'mass email android app' because no answers were posted.
+
+🔍 Searching Quora for: 'bulk email without getting blocked'
+   ⏩ Skipping 'Ask Question' for 'bulk email without getting blocked' because no answers were posted.
+
+🔍 Searching Quora for: 'send emails to list android'
+   ⚠️ No questions found for this keyword.
+   ⏩ Skipping 'Ask Question' for 'send emails to list android' because no answers were posted.
+
+🔍 Searching Quora for: 'email marketing for small business'
+   ⏩ Skipping 'Ask Question' for 'email marketing for small business' because no answers were posted.
+
+🎉 Session Done! Answers: 0 | Questions: 0
+============================================================
+  ✅ Quora answers attempted
+
+============================================================
+  📊 POSTING SUMMARY
+============================================================
+  ✅ quora: ✅ Quora answers attempted
+============================================================
+
+
+============================================================
+  🚀 OmniAgent Unified Poster — 2026-03-07 18:00:00
+  📋 Active platforms: telegram
+  🔴 LIVE MODE
+============================================================
+
+📸 Selected image: ChatGPT Image Mar 7, 2026, 12_18_28 AM.png
+
+────────────────────────────────────────
+📤 [TELEGRAM]
+  ✍️  Generated content (465 chars)
+  ❌ telegram posting failed: cannot import name 'send_message' from partially initialized module 'tools.telegram_tool' (most likely due to a circular import) (/Users/Jay/Projects/Personal LLM/OmniAgent/tools/telegram_tool.py)
+
+============================================================
+  📊 POSTING SUMMARY
+============================================================
+  ❌ telegram: ❌ telegram posting failed: cannot import name 'send_message' from partially init
+============================================================
+
+
+============================================================
+  🚀 OmniAgent Unified Poster — 2026-03-07 19:00:00
+  📋 Active platforms: facebook
+  🔴 LIVE MODE
+============================================================
+
+📸 Selected image: ChatGPT Image Mar 7, 2026, 12_18_28 AM.png
+
+────────────────────────────────────────
+📤 [FACEBOOK] (posting first to get public image URL)
+  ✍️  Generated content (438 chars)
+  ✅ Facebook post published (id=122103534567283190)(post_id=1047811215073134_122103534591283190)
+  🔗 Got public URL from Facebook: https://scontent.fdel11-2.fna.fbcdn.net/v/t39.30808-6/649077...
+
+────────────────────────────────────────
+📤 [FACEBOOK]
+  ⏩ Already posted this image to facebook. Skipping.
+
+============================================================
+  📊 POSTING SUMMARY
+============================================================
+  ❌ facebook: skipped (duplicate)
+============================================================
+
+
+
+👋 Shutting down scheduler...
+✅ Scheduler stopped gracefully.

@@ -1,0 +1,19 @@
+# Image Training Dependencies (LoRA)
+# Use a virtual environment: python3 -m venv venv_img && source venv_img/bin/activate
+# Install: pip install -r requirements_image.txt
+
+torch>=2.0.0
+torchvision
+transformers
+diffusers[torch]>=0.21.0
+accelerate
+peft
+bitsandbytes
+safetensors
+pydantic
+tensorboard
+datasets
+scipy
+ftfy
+numpy
+Pillow

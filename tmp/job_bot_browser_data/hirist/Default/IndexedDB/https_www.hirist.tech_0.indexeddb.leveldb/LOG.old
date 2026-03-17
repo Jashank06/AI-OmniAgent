@@ -1,0 +1,30 @@
+2026/03/09-21:09:34.903 140b73 Reusing MANIFEST /Users/Jay/Projects/Personal LLM/OmniAgent/tmp/job_bot_browser_data/hirist/Default/IndexedDB/https_www.hirist.tech_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/09-21:09:34.903 140b73 Recovering log #19
+2026/03/09-21:09:34.916 140b73 Reusing old log /Users/Jay/Projects/Personal LLM/OmniAgent/tmp/job_bot_browser_data/hirist/Default/IndexedDB/https_www.hirist.tech_0.indexeddb.leveldb/000019.log 
+2026/03/09-21:09:34.916 140b73 Delete type=2 #17
+2026/03/09-21:09:34.916 140b73 Delete type=2 #20
+2026/03/09-21:10:30.006 140b76 Level-0 table #24: started
+2026/03/09-21:10:30.020 140b76 Level-0 table #24: 723579 bytes OK
+2026/03/09-21:10:30.023 140b76 Delete type=0 #19
+2026/03/09-21:10:30.028 140b72 Compacting 1@1 + 1@2 files
+2026/03/09-21:10:30.040 140b72 Generated table #25@1: 7500 keys, 732678 bytes
+2026/03/09-21:10:30.040 140b72 Compacted 1@1 + 1@2 files => 732678 bytes
+2026/03/09-21:10:30.042 140b72 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/03/09-21:11:22.815 140b76 Level-0 table #27: started
+2026/03/09-21:11:22.829 140b76 Level-0 table #27: 754673 bytes OK
+2026/03/09-21:11:22.831 140b76 Delete type=2 #21
+2026/03/09-21:11:22.831 140b76 Delete type=2 #24
+2026/03/09-21:11:22.831 140b76 Delete type=0 #23
+2026/03/09-21:11:22.834 140b73 Compacting 1@1 + 1@2 files
+2026/03/09-21:11:22.848 140b73 Generated table #28@1: 8608 keys, 858769 bytes
+2026/03/09-21:11:22.850 140b73 Compacted 1@1 + 1@2 files => 858769 bytes
+2026/03/09-21:11:22.851 140b73 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/03/09-21:11:22.852 140b73 Delete type=2 #27
+2026/03/09-21:11:22.852 140b73 Delete type=2 #25
+2026/03/09-21:12:18.915 140b76 Level-0 table #30: started
+2026/03/09-21:12:18.931 140b76 Level-0 table #30: 747666 bytes OK
+2026/03/09-21:12:18.935 140b76 Delete type=0 #26
+2026/03/09-21:12:18.938 140b76 Compacting 1@1 + 1@2 files
+2026/03/09-21:12:18.958 140b76 Generated table #31@1: 9673 keys, 981472 bytes
+2026/03/09-21:12:18.959 140b76 Compacted 1@1 + 1@2 files => 981472 bytes
+2026/03/09-21:12:18.960 140b76 compacted to: files[ 0 0 1 0 0 0 0 ]

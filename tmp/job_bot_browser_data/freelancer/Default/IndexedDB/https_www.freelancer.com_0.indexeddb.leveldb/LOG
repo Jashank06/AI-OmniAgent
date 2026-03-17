@@ -1,0 +1,15 @@
+2026/03/10-00:58:02.006 175c47 Reusing MANIFEST /Users/Jay/Projects/Personal LLM/OmniAgent/tmp/job_bot_browser_data/freelancer/Default/IndexedDB/https_www.freelancer.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/10-00:58:02.006 175c47 Recovering log #86
+2026/03/10-00:58:02.007 175c47 Reusing old log /Users/Jay/Projects/Personal LLM/OmniAgent/tmp/job_bot_browser_data/freelancer/Default/IndexedDB/https_www.freelancer.com_0.indexeddb.leveldb/000086.log 
+2026/03/10-00:58:02.007 175c47 Delete type=2 #85
+2026/03/10-00:58:02.023 175c47 Manual compaction at level-0 from '\x00(\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00)\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/03/10-00:58:02.270 175c47 Level-0 table #91: started
+2026/03/10-00:58:02.272 175c47 Level-0 table #91: 1622 bytes OK
+2026/03/10-00:58:02.273 175c47 Delete type=0 #86
+2026/03/10-00:58:02.274 175c44 Manual compaction at level-0 from '\x00)\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00*\x00\x00\x00' @ 0 : 0; will stop at '\x00)\x00\x00\x05' @ 6008 : 1
+2026/03/10-00:58:02.274 175c44 Compacting 1@0 + 1@1 files
+2026/03/10-00:58:02.276 175c44 Generated table #92@0: 1849 keys, 192893 bytes
+2026/03/10-00:58:02.276 175c44 Compacted 1@0 + 1@1 files => 192893 bytes
+2026/03/10-00:58:02.278 175c44 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/10-00:58:02.278 175c44 Delete type=2 #91
+2026/03/10-00:58:02.278 175c44 Manual compaction at level-0 from '\x00)\x00\x00\x05' @ 6008 : 1 .. '\x00*\x00\x00\x00' @ 0 : 0; will stop at (end)
